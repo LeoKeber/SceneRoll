@@ -8,6 +8,9 @@ Leo Keber, &nbsp;
 
 Technical University of Munich
 
+[![Project Page](https://img.shields.io/badge/Project-Page-blue?logo=googlechrome&logoColor=white)](https://leokeber.github.io/projects/SceneRoll/)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.29054-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.29054)
+
 ![Teaser](assets/teaser.jpg)
 
 </div>
