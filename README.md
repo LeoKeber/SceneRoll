@@ -18,5 +18,19 @@ We propose SceneRoll, a Diffusion Forcing model for unbounded indoor 3D Gaussian
 
 ## Timeline
 
-⬜ Paper release (coming soon)  
+✅ Paper release (18.12.2026)  
 ⬜ Code release (coming soon)
+
+## Citation
+
+```bibtex
+@misc{keber2026scenerollstableunbounded3d,
+      title={SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing},
+      author={Leo Keber and Matthias Nießner and Yu Chi},
+      year={2026},
+      eprint={2612.29054},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.29054},
+}
+```
